@@ -5,7 +5,7 @@ order: 7
 title: About
 ---
 
-I'm David Berthiaume, founder and research engineer at Lixel.
+I'm David Berthiaume, founder and geospatial AI scientist at Lixel.
 
 Lixel is a small, focused practice built around four lanes: independent mathematics and computation research, technical consulting for hard problems in applied AI and scientific computing, advanced math and ML tutoring, and (in development) owned software and creative work.
 
