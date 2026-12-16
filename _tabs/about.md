@@ -15,7 +15,15 @@ Lixel strives to make a significant, positive contribution to the world, and to 
 
 ## Background
 
-I studied at Harvard, with cross-registration at MIT, and have published and patented work in mathematics and applied data science. I was Co-PI on a NASA scientific-computing project running parallel codes on heterogeneous GPU clusters, and I founded and sold a startup. Most of my work since has been engineering and research across applied ML, simulation, real-time systems, and graph algorithms. I've always enjoyed computer graphics and challenging problems. I also started writing games and graphics engines as a kid and never really stopped.
+I've spent more than 20 years on hard technical problems, much of it in geospatial work: remote sensing, computer vision and machine learning on imagery, LiDAR and vector data at national scale. I studied at Harvard, with cross-registration at MIT, and have published and patented work in mathematics and applied data science. I was named Inventor of the Year at Avalara.
+
+I was Co-PI on a NASA scientific-computing project running parallel codes on heterogeneous GPU clusters, and I founded and sold a startup. Most of my work since has been engineering and research across applied ML, simulation, real-time systems and graph algorithms. I also started writing games and graphics engines as a kid and never really stopped.
+
+## What I bring
+
+- **New ideas, taken all the way.** I invent, and I build the working system that turns an invention into a product.
+- **Scale.** I've run geospatial workflows across thousands of cloud instances and hundreds of terabytes of data.
+- **A team that keeps it.** I teach the methods underneath the work, so your team can run it, question it and extend it. More on the [Consulting](/consulting/) page.
 
 ## What "Lixel" means
 
