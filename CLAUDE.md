@@ -73,6 +73,8 @@ stays private.
 Live nav, from `_tabs/` — the site has moved well past the original
 About/Consulting/Writing/Contact sketch:
 
+- **Product** — what Lixel is building, marked "in development". First in the nav and
+  the focus of the home page.
 - **Research** — graph theory and computation; Four Color Theorem, Hadwiger's,
   partition and interface methods. Framed as upstream of Studio.
 - **Consulting** — hard technical problems in applied AI, scientific computing,
@@ -85,8 +87,8 @@ About/Consulting/Writing/Contact sketch:
 - Chirpy's **Categories** / **Tags** remain, demoted to the end.
 
 The home page is `_layouts/home.html` (`index.html` only names the layout): a
-hero banner, recent writing, the Mission block, umbrella cards for Research /
-Consulting / Learning, and a Studio teaser. The banner is the business card's
+hero banner, the product in brief (Understand, Scale, Trust), the Mission block, cards
+for Research / Studio / Consulting / Learning, and recent writing. The banner is the business card's
 front image, synced from `brand` as `assets/img/home-hero.webp` (2026-11-04),
 with the words set over its dark left side; its alt text describes the picture
 and nothing more.

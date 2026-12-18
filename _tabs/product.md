@@ -30,7 +30,7 @@ It's a conversation because it goes both ways. You ask, it answers, you correct 
 
 Frontier vision models can already look at a picture of a property and reason about it. Running them on every property in a country is another matter: it would take too long and cost far too much.
 
-So we use them as teachers. They look closely where it matters most, and what they know is stamped onto small, fast models that can go everywhere. That brings much of the power of a frontier model to millions of properties, at a small fraction of the cost and time.
+So we use them as teachers. What they know is stamped onto small, fast models that can go everywhere. That brings much of the power of a frontier model to millions of properties, at a small fraction of the cost and time.
 
 ## Trust
 
