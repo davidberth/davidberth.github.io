@@ -28,9 +28,9 @@ It's a conversation because it goes both ways. You ask, it answers, you correct 
 
 ## Scale
 
-The most capable AI models can already look at a picture of a property and reason about it. Running them on every property in a country is another matter: it would take too long and cost far too much.
+Frontier vision models can already look at a picture of a property and reason about it. Running them on every property in a country is another matter: it would take too long and cost far too much.
 
-That is the problem at the center of our work. We carry what the most capable models know to a scale they can't reach themselves, at a small fraction of the cost and time.
+So we use them as teachers. They look closely where it matters most, and what they know is stamped onto small, fast models that can go everywhere. That brings much of the power of a frontier model to millions of properties, at a small fraction of the cost and time.
 
 ## Trust
 
