@@ -17,10 +17,10 @@ timezone: America/New_York
 
 title: Lixel
 
-tagline: "Lixel: light + pixel. Emergence from fundamental building blocks."
+tagline: "A conversation with the world, at scale, that you can trust"
 
 description: >- # used by seo meta and the atom feed
-  Lixel: independent research in graph theory and computation, applied-AI and scientific-computing consulting, advanced math and ML tutoring, and creative software work.
+  Lixel is building a conversation with the world, at scale, that you can trust: ask about millions of properties in plain language, with answers drawn from imagery and maps and measured for accuracy.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.

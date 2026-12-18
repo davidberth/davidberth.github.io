@@ -1,13 +1,13 @@
 ---
 # the default layout is 'page'
 icon: fas fa-user
-order: 7
+order: 8
 title: About
 ---
 
 I'm David Berthiaume, founder and geospatial AI scientist at Lixel.
 
-Lixel is a small, focused practice built around four lanes: independent mathematics and computation research, technical consulting for hard problems in applied AI and scientific computing, advanced math and ML tutoring, and (in development) owned software and creative work.
+Lixel is building a way to ask about properties in plain language, across millions of them at once, and to know how far to trust the answer. More on the [Product](/product/) page. Alongside it, Lixel does independent research in mathematics and computation, creates software of its own, and consults and teaches.
 
 ## Mission
 

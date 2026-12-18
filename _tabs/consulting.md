@@ -1,6 +1,6 @@
 ---
 icon: fas fa-bullseye
-order: 2
+order: 5
 title: Consulting
 ---
 

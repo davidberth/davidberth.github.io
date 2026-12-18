@@ -1,6 +1,6 @@
 ---
 layout: archives
 icon: fas fa-pen-nib
-order: 5
+order: 4
 title: Writing
 ---

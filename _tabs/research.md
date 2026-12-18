@@ -1,12 +1,12 @@
 ---
 icon: fas fa-lightbulb
-order: 1
+order: 2
 title: Research
 ---
 
 ## The research program
 
-Lixel's research program is the heart of what the practice is for. It centers on hard, structural problems in mathematics and computation: questions where the path forward involves both deep combinatorial reasoning and serious computational validation.
+Lixel's research program centers on hard, structural problems in mathematics and computation: questions where the path forward involves both deep combinatorial reasoning and serious computational validation.
 
 ## Active threads
 
@@ -16,7 +16,7 @@ Lixel's research program is the heart of what the practice is for. It centers on
 
 **Partition and interface methods more generally.** A family of approaches in which a complex global property is verified by decomposing a structure into well-understood blocks and reasoning carefully about how those blocks interact across their interfaces. The same machinery underlies several of the threads above and connects naturally to the kind of large-scale, validated computation Lixel does on the consulting side.
 
-## Why this is the flagship
+## Why this work
 
 These problems sit at the intersection of pure mathematics and serious computation. They reward both careful proof work and well-engineered software for searching, verifying, and visualizing combinatorial structure. That is exactly the kind of work Lixel exists to do.
 
