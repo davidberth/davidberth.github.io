@@ -87,8 +87,7 @@ About/Consulting/Writing/Contact sketch:
 - Chirpy's **Categories** / **Tags** remain, demoted to the end.
 
 The home page is `_layouts/home.html` (`index.html` only names the layout): a
-hero banner, the product in brief (Understand, Scale, Trust), the Mission block, cards
-for Research / Studio / Consulting / Learning, and recent writing. The banner is the business card's
+hero banner, the product in brief (Understand, Scale, Trust), and recent writing. The banner is the business card's
 front image, synced from `brand` as `assets/img/home-hero.webp` (2026-11-04),
 with the words set over its dark left side; its alt text describes the picture
 and nothing more.

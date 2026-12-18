@@ -7,11 +7,7 @@ title: About
 
 I'm David Berthiaume, founder and geospatial AI scientist at Lixel.
 
-Lixel is building a way to ask about properties in plain language, across millions of them at once, and to know how far to trust the answer. More on the [Product](/product/) page. Alongside it, Lixel does independent research in mathematics and computation, creates software of its own, and consults and teaches.
-
-## Mission
-
-Lixel strives to make a significant, positive contribution to the world, and to help people who think and learn differently thrive and make contributions of their own.
+Lixel is building a way to ask about properties in plain language, across millions of them at once, and to know how far to trust the answer. More on the [Product](/product/) page.
 
 ## Background
 
