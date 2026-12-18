@@ -85,7 +85,7 @@ About/Consulting/Writing/Contact sketch:
 
 The home page is `_layouts/home.html` (`index.html` only names the layout): a
 hero banner, the product in brief (Understand, Scale, Trust), and recent writing. The banner is a
-real neighborhood in dusk with one building lit, synced from `brand` as
+real town in dusk with one building lit, synced from `brand` as
 `assets/img/home-hero.webp` (2026-12-18), with the words set over its dark left side; its alt text describes the picture
 and nothing more.
 
