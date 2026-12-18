@@ -2,7 +2,7 @@
 title: Graphics in reverse
 date: 2026-10-26 12:00:00 -0400
 categories: [Consulting]
-tags: [computer vision, computer graphics, teaching]
+tags: [computer vision, computer graphics]
 ---
 
 I'm just wrapping up a fun and challenging consulting project in image processing and computer vision. A big part of the fun was the team: I enjoyed working with them, and teaching the methods underneath the work as we went.

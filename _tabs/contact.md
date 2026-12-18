@@ -12,4 +12,4 @@ The fastest way to reach me is email.
 
 **GitHub.** [github.com/davidberth](https://github.com/davidberth)
 
-If there's something you'd like to ask about properties at scale, tell me the question. For consulting inquiries, a short note describing the problem and your team's context is the best place to start.
+If there's something you'd like to ask about properties at scale, tell me the question. For anything else, a short note is the best place to start.

@@ -13,6 +13,15 @@ From a client:
 
 > David combines deep industry experience with an exceptional ability to make complex analytical work simple, elegant, and scalable. He has been a professional, thoughtful partner, building a sophisticated imagery-analysis platform while helping our team understand the fundamentals behind it. His expertise and teaching have made a meaningful impact on our team.
 
+## What I bring
+
+Often the most useful thing I can do for a business isn't the code. It's seeing where the technology could take it, then building the path there.
+
+- **Direction.** I work with leadership on where a product should go: which problems are worth solving, which ideas could become a lasting advantage, and what to build first.
+- **Invention.** I develop new ideas with your team and help protect them, so what we create becomes yours to build on.
+- **Engineering that ships.** I build the working systems that turn those ideas into products, at the scale they need: thousands of cloud instances and hundreds of terabytes of data.
+- **A team that keeps it.** I teach the methods underneath the work, so your team can run it, question it and extend it.
+
 ## Where I'm strongest
 
 - **Geospatial.** Large-scale analysis of imagery and spatial data, from raw rasters and vectors to measurements a team can validate and build on.
