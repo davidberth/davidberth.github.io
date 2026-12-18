@@ -75,11 +75,10 @@ About/Consulting/Writing/Contact sketch:
 
 - **Product** — what Lixel is building, marked "in development". First in the nav and
   the focus of the home page.
-- **Research** — graph theory and computation; Four Color Theorem, Hadwiger's,
-  partition and interface methods.
 - **Writing**, **Contact**, **About**.
 - Chirpy's **Categories** / **Tags** remain, demoted to the end.
-- **Learning** and **Studio** were removed 2026-12-18; their text is in git.
+- **Learning**, **Studio** and **Research** were removed 2026-12-18 (Research "for now");
+  their text is in git.
 - **Consulting** is unlisted since 2026-12-18: `consulting.md`, live at `/consulting/` for
   anyone with the link, with nothing on the site linking to it.
 
