@@ -1,7 +1,8 @@
 ---
-icon: fas fa-bullseye
-order: 5
+layout: page
 title: Consulting
+permalink: /consulting/
+sitemap: false
 ---
 
 ## How I work

@@ -22,7 +22,7 @@ Often the most useful thing I can do for a business isn't the code. It's seeing 
 - **Direction.** I work with leadership on where a product should go: which problems are worth solving, which ideas could become a lasting advantage, and what to build first.
 - **Invention.** I develop new ideas with your team and help protect them, so what we create becomes yours to build on.
 - **Engineering that ships.** I build the working systems that turn those ideas into products, at the scale they need: thousands of cloud instances and hundreds of terabytes of data.
-- **A team that keeps it.** I teach the methods underneath the work, so your team can run it, question it and extend it. More on the [Consulting](/consulting/) page.
+- **A team that keeps it.** I teach the methods underneath the work, so your team can run it, question it and extend it.
 
 ## What "Lixel" means
 

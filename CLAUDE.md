@@ -77,11 +77,11 @@ About/Consulting/Writing/Contact sketch:
   the focus of the home page.
 - **Research** — graph theory and computation; Four Color Theorem, Hadwiger's,
   partition and interface methods.
-- **Consulting** — hard technical problems in applied AI, scientific computing,
-  research engineering.
 - **Writing**, **Contact**, **About**.
 - Chirpy's **Categories** / **Tags** remain, demoted to the end.
 - **Learning** and **Studio** were removed 2026-12-18; their text is in git.
+- **Consulting** is unlisted since 2026-12-18: `consulting.md`, live at `/consulting/` for
+  anyone with the link, with nothing on the site linking to it.
 
 The home page is `_layouts/home.html` (`index.html` only names the layout): a
 hero banner, the product in brief (Understand, Scale, Trust), and recent writing. The banner is a
