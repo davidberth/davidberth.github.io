@@ -1,7 +1,7 @@
 ---
 title: Graphics in reverse
 date: 2026-10-26 12:00:00 -0400
-categories: [Consulting]
+categories: [Computer Vision]
 tags: [computer vision, computer graphics]
 ---
 
