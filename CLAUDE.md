@@ -76,15 +76,12 @@ About/Consulting/Writing/Contact sketch:
 - **Product** — what Lixel is building, marked "in development". First in the nav and
   the focus of the home page.
 - **Research** — graph theory and computation; Four Color Theorem, Hadwiger's,
-  partition and interface methods. Framed as upstream of Studio.
+  partition and interface methods.
 - **Consulting** — hard technical problems in applied AI, scientific computing,
   research engineering.
-- **Learning** — advanced math and ML tutoring and mentoring, with explicit
-  support for people who think and learn differently.
-- **Studio** — owned software and creative work; The Dimming. Marked
-  "in development".
 - **Writing**, **Contact**, **About**.
 - Chirpy's **Categories** / **Tags** remain, demoted to the end.
+- **Learning** and **Studio** were removed 2026-12-18; their text is in git.
 
 The home page is `_layouts/home.html` (`index.html` only names the layout): a
 hero banner, the product in brief (Understand, Scale, Trust), and recent writing. The banner is a
@@ -93,7 +90,7 @@ real shoreline in dusk with one building lit, synced from `brand` as
 and nothing more.
 
 Note that this framing is broader than the consulting-only wedge in
-`brand/BRAND.md` — Learning in particular has no counterpart there. The
+`brand/BRAND.md`. The
 two should be reconciled; the site is the newer of the two.
 
 Writing about a project should link outward to that project, not restate it.
@@ -135,5 +132,4 @@ posts here are the public face of that work, subject to the posture in
   `brand/src/tokens.json` records it as `site.accent`. The LaTeX documents'
   blue is a separate question and still open.
 - No webmanifest, despite 192/512 icons being synced and available.
-- Positioning drift: `BRAND.md`'s wedge predates the current five-umbrella
-  site framing and omits Learning entirely.
+- Positioning drift: `BRAND.md`'s wedge predates the product-first site.

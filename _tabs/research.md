@@ -22,10 +22,10 @@ These problems sit at the intersection of pure mathematics and serious computati
 
 ## From research to product
 
-Research is upstream of [Studio](/studio/). Each thread here is chosen partly because it has a plausible path from idea to algorithm to product:
+Each thread here is chosen partly because it has a plausible path from idea to algorithm to product:
 
 - **Graph coloring work** (Four Color Theorem, partition methods) feeds toward fast, practical graph-coloring algorithms and the tooling around them.
-- **Latent procedural graphics**, growing out of the same partition and interface family, becomes the procedural-generation engine behind *The Dimming* and other Studio work to come.
+- **Latent procedural graphics**, growing out of the same partition and interface family, becomes the procedural-generation engine behind *The Dimming*, a game in development.
 
 New ideas tend to start here as proofs and prototypes, then mature into something people can use.
 
