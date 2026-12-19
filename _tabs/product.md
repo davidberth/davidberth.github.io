@@ -20,15 +20,18 @@ The questions we care about are the ones no database holds, because someone has 
 - Where has construction started, and then stalled?
 - Which neighborhoods are rebuilding after a fire, and which aren't?
 
-## One property, up close
+## From one property to a country
 
-An early example: one building in Louisville, Kentucky, photographed from the air in five directions. We marked out the roof and walls in every view, so a vision model could tell which part was which, and asked it to describe the building.
+It starts with one building, in Louisville, Kentucky, photographed from the air in five directions. We marked out its roof and walls, so a vision model could tell which part was which.
 
 <style>
   .property-views { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin: 1.25rem 0 0.5rem; }
   .property-views img { width: 100%; height: auto; margin: 0; border-radius: 4px; }
   .property-views a { display: block; margin: 0 !important; }
   .property-note { font-size: 0.85rem; color: var(--text-muted-color); }
+  .content .ask { width: fit-content; max-width: 85%; margin: 1.5rem 0 0.75rem auto; padding: 0.5rem 1rem; border: 1px solid #ffce1d; border-radius: 1rem 1rem 0.2rem 1rem; }
+  .content .answer { max-width: 85%; margin: 0 0 1.25rem; padding-left: 1rem; border-left: 3px solid var(--text-muted-color); }
+  .content img.wide-view { border-radius: 4px; }
   @media (max-width: 575px) { .property-views { grid-template-columns: repeat(2, 1fr); } }
 </style>
 
@@ -39,22 +42,32 @@ An early example: one building in Louisville, Kentucky, photographed from the ai
   <img src="/assets/img/example/south-parts.webp" width="471" height="471" alt="The building looking south, roof and walls shaded">
   <img src="/assets/img/example/west-parts.webp" width="579" height="579" alt="The building looking west, roof and walls shaded">
   <img src="/assets/img/example/above-tree.webp" width="521" height="521" alt="The building from straight above, with one tree crown outlined in green where it reaches over the edge of the roof">
-</div>
-<p class="property-note">Red is the roof, and each other color is a direction a wall faces. In the last view, green outlines a tree that reaches over the roof.</p>
+</div><p class="property-note">Red is the roof, and each other color is a direction a wall faces. In the last view, green outlines a tree that reaches over the roof.</p>
 
-**What the model saw.** It described "a round portico of white columns under a copper-colored dome," a glass front and drive-up lanes. It found no readable sign in any view, and concluded that the layout "most likely points to a bank branch." It is a bank.
+<p class="ask">Is this a bank? If so, how big is it?</p>
+<p class="answer">Most likely, yes. I can't read a sign in any view, but it has a domed entrance, a glass front and drive-up lanes. It covers about 3,400 square feet, and the roof is about 16 feet above the ground. I measured that from the photographs, and a separate lidar survey agrees.</p>
+<p class="ask">Is it in a flood zone?</p>
+<p class="answer">FEMA's map puts it in zone X, an area of minimal flood hazard.</p>
+<p class="ask">Are there any trees over the roof?</p>
+<p class="answer">At least one. It reaches over the edge by the entrance and covers a little under 2% of the roof.</p>
+<p class="ask">What about the buildings around it?</p>
+<p class="answer">A few of them, too. They're lit in gold.</p>
 
-**What the maps and measurements add:**
+<img class="wide-view" src="/assets/img/example/block.webp" width="1680" height="1120" alt="The same building and its neighbors from above, darkened to navy, with the buildings that have trees over the roof lit in gold">
 
-- **Roof height:** 16 feet (4.9 meters), measured from the photographs. A separate lidar survey gives the same height.
-- **Footprint:** about 3,400 square feet (320 square meters), including the drive-through.
-- **Trees:** at least one crown reaches over the roof, covering a little under 2% of it.
-- **Flood zone:** FEMA's map shows zone X, an area of minimal flood hazard.
-- **Ground elevation:** 533 feet (162 meters) above sea level.
+<p class="ask">And the whole neighborhood?</p>
+<p class="answer">About three in ten. There are roughly 750 buildings here, counting garages and sheds.</p>
 
-This is early research: one building, chosen by hand. Doing it for millions of properties, and measuring how often it's right, is what we're building.
+<img class="wide-view" src="/assets/img/example/neighborhood.webp" width="1680" height="1120" alt="The whole neighborhood from above, darkened to navy, with a few hundred buildings lit in gold among the streets and trees">
 
-<p class="property-note">Imagery: KyFromAbove, Kentucky Division of Geographic Information. Building outline: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, with the drive-through moved about a meter to match lidar. Elevation and lidar: USGS and KyFromAbove. Flood zone: FEMA.</p>
+<p class="ask">Now ask about the whole country.</p>
+<p class="answer">That's where this is going. Aerial imagery already covers the lower 48 states. Being able to ask all of it, and trust the answer, is what we're building.</p>
+
+<img class="wide-view" src="/assets/img/example/country.webp" width="1680" height="1120" alt="A relief map of the lower 48 states in dark blue, with state lines">
+
+This is early research. The answers are real and come from public imagery and data, but the conversation is written out to show how it will work. The building was chosen by hand, and the gold is an illustration, not a measured result. The building is, in fact, a bank.
+
+<p class="property-note">Imagery: KyFromAbove, Kentucky Division of Geographic Information; USDA NAIP. Lidar: KyFromAbove. Building outlines: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, with the drive-through moved about a meter to match lidar. Flood zone: FEMA. US map: U.S. Census Bureau, Natural Earth.</p>
 
 ## Understand
 
