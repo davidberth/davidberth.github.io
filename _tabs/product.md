@@ -2,6 +2,8 @@
 icon: fas fa-comments
 order: 1
 title: Product
+seo:
+  type: WebPage
 description: Ask about millions of properties in plain language, and know how far to trust the answer.
 ---
 

@@ -3,11 +3,13 @@
 icon: fas fa-user
 order: 8
 title: About
+seo:
+  type: AboutPage
 ---
 
-I'm David Berthiaume, founder and geospatial AI scientist at Lixel.
+Lixel LLC is building AI software that lets you ask about properties in plain language, across millions of them at once, and know how far to trust the answer. More on the [Product](/product/) page.
 
-Lixel is building a way to ask about properties in plain language, across millions of them at once, and to know how far to trust the answer. More on the [Product](/product/) page.
+I'm David Berthiaume, founder and geospatial AI scientist at Lixel.
 
 ## Background
 

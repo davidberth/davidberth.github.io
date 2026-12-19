@@ -1,0 +1,22 @@
+<!-- Who Lixel is, for search engines and other automated readers (schema.org). -->
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": {{ '/#organization' | absolute_url | jsonify }},
+    "name": {{ site.title | jsonify }},
+    "legalName": {{ site.legal_name | jsonify }},
+    "url": {{ '/' | absolute_url | jsonify }},
+    "logo": {{ '/assets/img/favicons/web-app-manifest-512x512.png' | absolute_url | jsonify }},
+    "description": {{ site.description | strip | jsonify }},
+    "foundingDate": "{{ site.founding_date | date: '%Y-%m-%d' }}",
+    "email": {{ site.social.email | jsonify }},
+    "founder": {
+      "@type": "Person",
+      "name": "David Berthiaume",
+      "jobTitle": "Founder & Geospatial AI Scientist",
+      "url": {{ '/about/' | absolute_url | jsonify }},
+      "sameAs": ["https://www.linkedin.com/in/dmberthiaume/", "https://github.com/davidberth"]
+    }
+  }
+</script>

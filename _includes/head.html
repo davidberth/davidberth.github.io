@@ -48,13 +48,24 @@
     {% assign seo_tags = seo_tags | replace: old_meta_clip, new_meta_clip %}
   {% endif %}
 
+  {% unless page.layout == 'post' %}
+    {% assign seo_tags = seo_tags
+      | replace: '<meta property="og:type" content="article" />', '<meta property="og:type" content="website" />'
+    %}
+  {% endunless %}
+
   {{ seo_tags }}
 
+  {% if page.layout == 'home' %}
+    {% include organization.html %}
+  {% endif %}
+
   <title>
-    {%- unless page.layout == 'home' -%}
-      {{ page.title | append: ' | ' }}
-    {%- endunless -%}
-    {{ site.title }}
+    {%- if page.layout == 'home' -%}
+      {{ page.title | default: site.title }}
+    {%- else -%}
+      {{ page.title | append: ' | ' }}{{ site.title }}
+    {%- endif -%}
   </title>
 
   {% include_cached favicons.html %}

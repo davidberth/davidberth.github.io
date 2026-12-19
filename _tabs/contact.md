@@ -2,6 +2,8 @@
 icon: fas fa-envelope
 order: 7
 title: Contact
+seo:
+  type: ContactPage
 ---
 
 The fastest way to reach me is email.

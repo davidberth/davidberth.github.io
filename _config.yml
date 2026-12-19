@@ -17,6 +17,10 @@ timezone: America/New_York
 
 title: Lixel
 
+# The company, for the footer and the Organization data in _includes/organization.html.
+legal_name: Lixel LLC
+founding_date: 2026-05-12
+
 tagline: "A conversation with the world, at scale, that you can trust"
 
 description: >- # used by seo meta and the atom feed
