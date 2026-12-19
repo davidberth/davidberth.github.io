@@ -60,7 +60,7 @@ It starts with one building, in Louisville, Kentucky, photographed from the air 
 
 <img class="wide-view" src="/assets/img/example/neighborhood.webp" width="1680" height="1120" alt="The whole neighborhood from above, darkened to navy, with a few hundred buildings lit in gold among the streets and trees">
 
-<p class="ask">Now ask about the whole country.</p>
+<p class="ask">And the whole country?</p>
 <p class="answer">That's where this is going. Aerial imagery already covers the lower 48 states. Being able to ask all of it, and trust the answer, is what we're building.</p>
 
 <img class="wide-view" src="/assets/img/example/country.webp" width="1680" height="1120" alt="A relief map of the lower 48 states in dark blue, with state lines">
