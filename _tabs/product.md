@@ -22,7 +22,9 @@ The questions we care about are the ones no database holds, because someone has 
 
 ## From one property to a country
 
-It starts with one building, in Louisville, Kentucky, photographed from the air in five directions. We marked out its roof and walls, so a vision model could tell which part was which.
+It starts with one building, in Louisville, Kentucky, photographed from the air in five directions.
+
+Nobody drew the walls you see here. Software starts with the building's outline from a public map, then works out the height of the ground and the roof by finding where the photographs agree. That gives a simple 3D shape. Because the camera's position and angle are known for every photograph, the software can project the roof and each wall into all five, so the same wall is known as the same wall wherever it appears. Five separate pictures become one building.
 
 <style>
   .property-views { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin: 1.25rem 0 0.5rem; }
@@ -60,7 +62,7 @@ It starts with one building, in Louisville, Kentucky, photographed from the air 
 
 <img class="wide-view" src="/assets/img/example/country.webp" width="1680" height="1120" alt="A relief map of the lower 48 states in dark navy, with small gold lights scattered where people live, thickest around the big cities">
 
-<p class="property-note">Imagery: KyFromAbove, Kentucky Division of Geographic Information; USDA NAIP. Lidar: KyFromAbove. Building outlines: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, with the drive-through moved about a meter to match lidar. Flood zone: FEMA. US map: U.S. Census Bureau, Natural Earth; its gold lights are an illustration, scattered by population.</p>
+<p class="property-note">Imagery: KyFromAbove, Kentucky Division of Geographic Information; USDA NAIP. Lidar: KyFromAbove. Building outlines: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, with the drive-through's position, size and height corrected using lidar. Flood zone: FEMA. US map: U.S. Census Bureau, Natural Earth; its gold lights are an illustration, scattered by population.</p>
 
 ## Understand
 
