@@ -27,7 +27,7 @@ An early example: one building in Louisville, Kentucky, photographed from the ai
 <style>
   .property-views { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin: 1.25rem 0 0.5rem; }
   .property-views img { width: 100%; height: auto; margin: 0; border-radius: 4px; }
-  .property-views a { display: block; margin: 0; }
+  .property-views a { display: block; margin: 0 !important; }
   .property-note { font-size: 0.85rem; color: var(--text-muted-color); }
   @media (max-width: 575px) { .property-views { grid-template-columns: repeat(2, 1fr); } }
 </style>
@@ -40,7 +40,7 @@ An early example: one building in Louisville, Kentucky, photographed from the ai
   <img src="/assets/img/example/west-parts.webp" width="579" height="579" alt="The building looking west, roof and walls shaded">
   <img src="/assets/img/example/above-tree.webp" width="521" height="521" alt="The building from straight above, with one tree crown outlined in green where it reaches over the edge of the roof">
 </div>
-<p class="property-note">Red is the roof, and each other color is a direction a wall faces. Green outlines a tree that reaches over the roof.</p>
+<p class="property-note">Red is the roof, and each other color is a direction a wall faces. In the last view, green outlines a tree that reaches over the roof.</p>
 
 **What the model saw.** It described "a round portico of white columns under a copper-colored dome," a glass front and drive-up lanes. It found no readable sign in any view, and concluded that the layout "most likely points to a bank branch." It is a bank.
 
