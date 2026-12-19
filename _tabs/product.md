@@ -50,13 +50,8 @@ It starts with one building, in Louisville, Kentucky, photographed from the air 
 <p class="answer">FEMA's map puts it in zone X, an area of minimal flood hazard.</p>
 <p class="ask">Are there any trees over the roof?</p>
 <p class="answer">At least one. It reaches over the edge by the entrance and covers a little under 2% of the roof.</p>
-<p class="ask">What about the buildings around it?</p>
-<p class="answer">A few of them, too. They're lit in gold.</p>
-
-<img class="wide-view" src="/assets/img/example/block.webp" width="1680" height="1120" alt="The same building and its neighbors from above, darkened to navy, with the buildings that have trees over the roof lit in gold">
-
-<p class="ask">And the whole neighborhood?</p>
-<p class="answer">About three in ten. There are roughly 750 buildings here, counting garages and sheds.</p>
+<p class="ask">What about the rest of the neighborhood?</p>
+<p class="answer">About three in ten buildings have trees over the roof. They're lit in gold. There are roughly 750 buildings here, counting garages and sheds.</p>
 
 <img class="wide-view" src="/assets/img/example/neighborhood.webp" width="1680" height="1120" alt="The whole neighborhood from above, darkened to navy, with a few hundred buildings lit in gold among the streets and trees">
 
