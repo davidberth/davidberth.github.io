@@ -13,7 +13,7 @@ I'm David Berthiaume, founder and geospatial AI scientist at Lixel.
 
 ## Background
 
-I've spent more than 20 years on hard technical problems, much of it in geospatial work: remote sensing, computer vision and machine learning on imagery, LiDAR and vector data at national scale. I studied at Harvard, with cross-registration at MIT, and have published and patented work in mathematics and applied data science. I was named Inventor of the Year at Avalara.
+I've spent more than 20 years on hard technical problems, much of it in geospatial work: remote sensing, computer vision and machine learning on imagery, LiDAR and vector data at national scale. I studied at Harvard, with cross-registration at MIT, and have published work in mathematics and applied data science. I'm the inventor on four US patents in geospatial analysis, with more pending in computer vision, natural language processing and generative AI, and I was named Inventor of the Year at Avalara.
 
 I was Co-PI on a NASA scientific-computing project running parallel codes on heterogeneous GPU clusters, and I founded and sold a startup. I've built systems that run on thousands of cloud instances and hundreds of terabytes of data. Most of my work since has been engineering and research across applied ML, simulation, real-time systems and graph algorithms. I also started writing games and graphics engines as a kid and never really stopped.
 
