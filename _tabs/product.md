@@ -22,7 +22,7 @@ The questions we care about are the ones no database holds, because someone has 
 
 ## From one property to a country
 
-It starts with one building, in Louisville, Kentucky, photographed from the air in five directions. Software works out its roof and walls from the photographs and the camera geometry, and a vision model describes what's there.
+It starts with one building, in Louisville, Kentucky, photographed from the air in five directions. Models work out its roof and walls from the photographs and the camera geometry, and a vision model describes what's there from the imagery and this context.
 
 <style>
   .property-views { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin: 1.25rem 0 0.5rem; }
@@ -56,7 +56,7 @@ It starts with one building, in Louisville, Kentucky, photographed from the air 
 <img class="wide-view" src="/assets/img/example/neighborhood.webp" width="1680" height="1120" alt="The whole neighborhood from above, darkened to navy, with a few hundred buildings lit in gold among the streets and trees">
 
 <p class="ask">And the whole country?</p>
-<p class="answer">The same question, asked of more than 100 million buildings. That's the scale this is being built for, and a mixture of small, specialized experts is what makes it affordable.</p>
+<p class="answer">The same question, asked of more than 100 million buildings. That's the scale this is being built for. A cascading set of models, from frontier vision models to mixtures of specialized experts, makes it affordable and tractable.</p>
 
 <img class="wide-view" src="/assets/img/example/country.webp" width="1680" height="1120" alt="A relief map of the lower 48 states in dark navy, with small gold lights scattered where people live, thickest around the big cities">
 
