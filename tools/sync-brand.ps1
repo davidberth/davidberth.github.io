@@ -71,7 +71,7 @@ $map = @(
     @{ From = 'web\lixel-32.png';   To = "$favicons\favicon-32x32.png" }
     @{ From = 'web\lixel-48.png';   To = "$favicons\favicon-48x48.png" }
     @{ From = 'web\lixel-96.png';   To = "$favicons\favicon-96x96.png" }
-    @{ From = 'web\lixel-180.png';  To = "$favicons\apple-touch-icon.png" }
+    @{ From = 'web\lixel-touch-icon.png'; To = "$favicons\apple-touch-icon.png" }
     @{ From = 'web\lixel-192.png';  To = "$favicons\web-app-manifest-192x192.png" }
     @{ From = 'web\lixel-512.png';  To = "$favicons\web-app-manifest-512x512.png" }
     @{ From = 'web\favicon.ico';    To = "$favicons\favicon.ico" }
@@ -79,6 +79,7 @@ $map = @(
     @{ From = 'logo\lixel-mark.svg'; To = "$repo\assets\img\lixel-mark.svg" }
     @{ From = 'scss\_lixel-tokens.scss'; To = "$repo\_sass\_lixel-tokens.scss" }
     @{ From = 'web\home-hero.webp'; To = "$repo\assets\img\home-hero.webp" }
+    @{ From = 'web\link-preview.jpg'; To = "$repo\assets\img\link-preview.jpg" }
 )
 
 $changed = 0
