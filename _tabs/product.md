@@ -99,7 +99,7 @@ Organizations that need to understand a great many properties, and can't visit t
 
 Lixel is being built as one software product that every customer uses to ask their own questions. A new question teaches the system something new, and what it learns can run anywhere there's imagery to look at. Going from one property to a million takes more computing, not more people.
 
-It isn't a catalog of data to buy. It's the ability to create the data you need.
+It isn't a catalog of data to buy. It's the ability to create the data you need, and to work out what it means for your question.
 
 ## Talk to us
 
