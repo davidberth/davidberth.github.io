@@ -7,7 +7,7 @@ seo:
 description: Ask about millions of properties in plain language, and know how far to trust the answer.
 ---
 
-> **In development.** This page describes what Lixel is building.
+> **In development.** This page describes what Lixel is building. The examples are demonstrations only.
 {: .prompt-info }
 
 ## A conversation with the world, at scale, that you can trust
@@ -22,9 +22,7 @@ The questions we care about are the ones no database holds, because someone has 
 - Where has construction started, and then stalled?
 - Which neighborhoods are rebuilding after a fire, and which aren't?
 
-## A question that can see
-
-Most tools can only search what's already in a database. Here, a question can see. Lixel looks at the properties themselves, pulls out what the question needs, and works through the answer.
+## From one property to a country
 
 <style>
   .property-views { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin: 1.25rem 0 0.5rem; }
@@ -36,22 +34,6 @@ Most tools can only search what's already in a database. Here, a question can se
   .content img.wide-view { border-radius: 4px; }
   @media (max-width: 575px) { .property-views { grid-template-columns: repeat(2, 1fr); } }
 </style>
-
-<p class="ask">We do lawn care. Find homes where our work would be seen: a big, open lawn that needs help, near a busy road, where the owner could likely afford us.</p>
-<p class="answer">First I looked at the yards. Of about 900 homes here, around 200 have a big, open lawn that looks thin or pale.</p>
-
-<img class="wide-view" src="/assets/img/example/lawns-seen.webp" width="1680" height="1120" alt="A dark aerial map of a neighborhood, with about 200 home lots lit in gold where the lawn looks like it needs care">
-
-<p class="answer">Then I looked up the traffic and the home values. 27 of those are close to a busy road and worth more than most homes nearby. Each one comes with the reasons it was picked.</p>
-
-<img class="wide-view" src="/assets/img/example/lawns-kept.webp" width="1680" height="1120" alt="The same map with the busy roads drawn in pale blue and only 27 lots still bright gold, most of them close to a road">
-
-<p class="ask">Rank them by how many people drive past each day.</p>
-<p class="answer">Done, busiest road first.</p>
-
-<p class="property-note">An illustration. The conversation is written, the lawns were picked by a rough rule and not checked, and the maps are mirrored to protect privacy. Imagery: USDA NAIP. Property lines, buildings and home values: MassGIS. Traffic: MassDOT.</p>
-
-## From one property to a country
 
 It starts with one building, in Louisville, Kentucky, photographed from the air in five directions. Models work out its roof and walls from the photographs and the camera geometry, and a vision model describes what's there from the imagery and this context.
 
@@ -75,12 +57,28 @@ It starts with one building, in Louisville, Kentucky, photographed from the air 
 
 <img class="wide-view" src="/assets/img/example/neighborhood.webp" width="1680" height="1120" alt="The whole neighborhood from above, darkened to navy, with a few hundred buildings lit in gold among the streets and trees">
 
+### A question that can see
+
+Most tools can only search what's already in a database. Here, a question can see. Lixel looks at the properties themselves, pulls out what the question needs, and works through the answer.
+
+<p class="ask">We do lawn care. Find homes where our work would be seen: a big, open lawn that needs help, near a busy road, where the owner could likely afford us.</p>
+<p class="answer">First I looked at the yards. Of about 900 homes here, around 200 have a big, open lawn that looks thin or pale.</p>
+
+<img class="wide-view" src="/assets/img/example/lawns-seen.webp" width="1680" height="1120" alt="A dark aerial map of a neighborhood, with about 200 home lots lit in gold where the lawn looks like it needs care">
+
+<p class="answer">Then I looked up the traffic and the home values. 27 of those are close to a busy road and worth more than most homes nearby. Each one comes with the reasons it was picked.</p>
+
+<img class="wide-view" src="/assets/img/example/lawns-kept.webp" width="1680" height="1120" alt="The same map with the busy roads drawn in pale blue and only 27 lots still bright gold, most of them close to a road">
+
+<p class="ask">Rank them by how many people drive past each day.</p>
+<p class="answer">Done, busiest road first.</p>
+
 <p class="ask">And the whole country?</p>
-<p class="answer">The same question, asked of more than 100 million buildings. That's the scale this is being built for. A cascading set of models, from frontier vision models to mixtures of specialized experts, makes it affordable and tractable.</p>
+<p class="answer">The same kind of question, asked of more than 100 million buildings. That's the scale this is being built for. A cascading set of models, from frontier vision models to mixtures of specialized experts, makes it affordable and tractable.</p>
 
 <img class="wide-view" src="/assets/img/example/country.webp" width="1680" height="1120" alt="A relief map of the lower 48 states in dark navy, with small gold lights scattered where people live, thickest around the big cities">
 
-<p class="property-note">Imagery: KyFromAbove, Kentucky Division of Geographic Information; USDA NAIP. Lidar: KyFromAbove. Building outlines: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, with the drive-through's position, size and height corrected using lidar. Flood zone: FEMA. US map: U.S. Census Bureau, Natural Earth; its gold lights are an illustration, scattered by population.</p>
+<p class="property-note">Imagery: KyFromAbove, Kentucky Division of Geographic Information; USDA NAIP. Lidar: KyFromAbove. Building outlines: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Flood zone: FEMA. Property lines, buildings and home values: MassGIS. Traffic: MassDOT. US map: U.S. Census Bureau, Natural Earth.</p>
 
 ## Understand
 
