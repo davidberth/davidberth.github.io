@@ -45,7 +45,7 @@ It starts with one building, in Louisville, Kentucky, photographed from the air 
 </div><p class="property-note">Red is the roof, and each other color is a direction a wall faces. In the last view, green outlines a tree that reaches over the roof.</p>
 
 <p class="ask">Is this a bank? If so, how big is it?</p>
-<p class="answer">Most likely, yes. I can't read a sign in any view, but it has a domed entrance, a glass front and drive-up lanes. It covers about 3,400 square feet, and the roof is about 16 feet above the ground. I measured that from the photographs, and a separate lidar survey agrees.</p>
+<p class="answer">Most likely, yes. It has a formal entrance, with white columns under a copper-colored dome, a glass front, and a covered drive-through with drive-up lanes. Together, those point to a bank branch. It covers about 3,400 square feet, and the roof is about 16 feet above the ground. I measured that from the photographs, and a separate lidar survey agrees.</p>
 <p class="ask">Is it in a flood zone?</p>
 <p class="answer">FEMA's map puts it in zone X, an area of minimal flood hazard.</p>
 <p class="ask">Are there any trees over the roof?</p>
