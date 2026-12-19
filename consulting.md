@@ -3,6 +3,7 @@ layout: page
 title: Consulting
 permalink: /consulting/
 sitemap: false
+published: false
 ---
 
 ## How I work

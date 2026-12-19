@@ -79,8 +79,8 @@ About/Consulting/Writing/Contact sketch:
 - Chirpy's **Categories** / **Tags** remain, demoted to the end.
 - **Learning**, **Studio** and **Research** were removed 2026-12-18 (Research "for now");
   their text is in git.
-- **Consulting** is unlisted since 2026-12-18: `consulting.md`, live at `/consulting/` for
-  anyone with the link, with nothing on the site linking to it.
+- **Consulting** is off the site for now (2026-12-18): `consulting.md` stays in the repo with
+  `published: false`; remove that line to bring it back.
 
 The home page is `_layouts/home.html` (`index.html` only names the layout): a
 hero banner, the product in brief (Understand, Scale, Trust), and recent writing. The banner is a
