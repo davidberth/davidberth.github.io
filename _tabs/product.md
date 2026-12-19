@@ -91,7 +91,18 @@ Underneath is a remote sensing pipeline built with the same care, drawing on mor
 
 ## Who it's for
 
-Organizations that need to understand a great many properties, and can't visit them one by one. It isn't a catalog of data to buy. It's the ability to create the data you need, and to know what it's worth.
+Organizations that need to understand a great many properties, and can't visit them one by one:
+
+- **Real estate:** where is construction starting, stalling, or finished?
+- **Insurance:** what condition are the properties we cover in, and what surrounds them?
+- **Disaster preparation and response:** what's exposed, what was damaged, and what's being rebuilt?
+- **Geospatial analytics:** how do we create data that doesn't exist yet, and know what it's worth?
+
+## How it grows
+
+Lixel is being built as one software product that every customer uses to ask their own questions. A new question teaches the system something new, and what it learns can run anywhere there's imagery to look at. Going from one property to a million takes more computing, not more people.
+
+It isn't a catalog of data to buy. It's the ability to create the data you need.
 
 ## Talk to us
 
