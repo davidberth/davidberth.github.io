@@ -61,11 +61,9 @@ It starts with one building, in Louisville, Kentucky, photographed from the air 
 <img class="wide-view" src="/assets/img/example/neighborhood.webp" width="1680" height="1120" alt="The whole neighborhood from above, darkened to navy, with a few hundred buildings lit in gold among the streets and trees">
 
 <p class="ask">And the whole country?</p>
-<p class="answer">That's where this is going. Aerial imagery already covers the lower 48 states. Being able to ask all of it, and trust the answer, is what we're building.</p>
+<p class="answer">The same question, asked of more than 100 million buildings. That's the scale this is being built for.</p>
 
 <img class="wide-view" src="/assets/img/example/country.webp" width="1680" height="1120" alt="A relief map of the lower 48 states in dark blue, with state lines">
-
-This is early research. The answers are real and come from public imagery and data, but the conversation is written out to show how it will work. The building was chosen by hand, and the gold is an illustration, not a measured result. The building is, in fact, a bank.
 
 <p class="property-note">Imagery: KyFromAbove, Kentucky Division of Geographic Information; USDA NAIP. Lidar: KyFromAbove. Building outlines: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, with the drive-through moved about a meter to match lidar. Flood zone: FEMA. US map: U.S. Census Bureau, Natural Earth.</p>
 
