@@ -63,9 +63,9 @@ It starts with one building, in Louisville, Kentucky, photographed from the air 
 <p class="ask">And the whole country?</p>
 <p class="answer">The same question, asked of more than 100 million buildings. That's the scale this is being built for.</p>
 
-<img class="wide-view" src="/assets/img/example/country.webp" width="1680" height="1120" alt="A relief map of the lower 48 states in dark navy, with gold pixels scattered where people live, thickest around the big cities">
+<img class="wide-view" src="/assets/img/example/country.webp" width="1680" height="1120" alt="A relief map of the lower 48 states in dark navy, with small gold lights scattered where people live, thickest around the big cities">
 
-<p class="property-note">Imagery: KyFromAbove, Kentucky Division of Geographic Information; USDA NAIP. Lidar: KyFromAbove. Building outlines: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, with the drive-through moved about a meter to match lidar. Flood zone: FEMA. US map: U.S. Census Bureau, Natural Earth; its gold pixels are an illustration, scattered by population.</p>
+<p class="property-note">Imagery: KyFromAbove, Kentucky Division of Geographic Information; USDA NAIP. Lidar: KyFromAbove. Building outlines: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, with the drive-through moved about a meter to match lidar. Flood zone: FEMA. US map: U.S. Census Bureau, Natural Earth; its gold lights are an illustration, scattered by population.</p>
 
 ## Understand
 
