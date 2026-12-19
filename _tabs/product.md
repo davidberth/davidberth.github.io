@@ -22,9 +22,7 @@ The questions we care about are the ones no database holds, because someone has 
 
 ## From one property to a country
 
-It starts with one building, in Louisville, Kentucky, photographed from the air in five directions.
-
-Nobody drew the walls you see here. Software starts with the building's outline from a public map, then works out the height of the ground and the roof by finding where the photographs agree. That gives a simple 3D shape. Because the camera's position and angle are known for every photograph, the software can project the roof and each wall into all five, so the same wall is known as the same wall wherever it appears. Five separate pictures become one building.
+It starts with one building, in Louisville, Kentucky, photographed from the air in five directions. Software works out its roof and walls from the photographs and the camera geometry, and a vision model describes what's there.
 
 <style>
   .property-views { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin: 1.25rem 0 0.5rem; }
@@ -58,7 +56,7 @@ Nobody drew the walls you see here. Software starts with the building's outline 
 <img class="wide-view" src="/assets/img/example/neighborhood.webp" width="1680" height="1120" alt="The whole neighborhood from above, darkened to navy, with a few hundred buildings lit in gold among the streets and trees">
 
 <p class="ask">And the whole country?</p>
-<p class="answer">The same question, asked of more than 100 million buildings. That's the scale this is being built for.</p>
+<p class="answer">The same question, asked of more than 100 million buildings. That's the scale this is being built for, and a mixture of small, specialized experts is what makes it affordable.</p>
 
 <img class="wide-view" src="/assets/img/example/country.webp" width="1680" height="1120" alt="A relief map of the lower 48 states in dark navy, with small gold lights scattered where people live, thickest around the big cities">
 
